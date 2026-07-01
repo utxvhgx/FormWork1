@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟอร์มสมัครเข้ามหาวิทยาลัย</title>
+</head>
+<body>
+    <h1><div style="background-color: rgb(8, 178, 234);">การใส่สีพื้นหลัง</div></h1>
+
+    <h1 style="text-align: center; background-color: rgb(202, 100, 237);">การจัดข้อความให้อยู่ตรงกลางด้วย</h1>
+
+    <h1 style="color:blue;">ฟอร์มสมัครเข้ามหาวิทยาลัย</h1>
+
+    <form action="university" method="post">
+        <!--ข้อความ-->
+        ชื่อ:<input type="text" required> <br>
+        นามสกุล:<input type="text" required> <br>
+
+        <!--อีเมล-->
+        อีเมล:<input type="email"> <br>
+        <!--รหัสผ่าน-->
+        รหัสผ่าน:<input type="password"> <br>
+        <!--radio-->
+        เพศ:
+        <input type="radio" name="gende" > ชาย 
+        <input type="radio" name="gende" > หญิง 
+        <input type="radio" name="gende" > ไม่ระบุ <br>
+        <!--ระดับการศึกษา-->
+        ระดับการศึกษา:
+        <select>
+            <option>ม.4</option>
+            <option>ม.5</option>
+            <option>ม.6</option>
+        </select> <br>
+
+        <!--checkbox-->
+        <input type="checkbox"> ยอมรับเงื่อนไขเพื่อเข้ามหาวิทยาลัย <br>
+        <input type="checkbox"> ไม่ยอมรับการเข้ามาหาวิทยาลัย <br>
+        <!--submit-->
+        <input type="submit" value="ส่งข้อมูล"> <br>
+    </form>
+</body>
+</html>
